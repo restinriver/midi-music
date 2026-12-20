@@ -1,3 +1,7 @@
+# 回复语言
+
+所有面向用户的回复都采用中文
+
 # CLAUDE.md
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
